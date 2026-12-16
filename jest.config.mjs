@@ -5,6 +5,10 @@ export default {
   collectCoverageFrom: ['server/**/*.{ts,js,jsx,mjs}'],
   testMatch: ['<rootDir>/(server|job)/**/?(*.)(cy|test).{ts,js,jsx,mjs}'],
   testEnvironment: 'node',
+  moduleNameMapper: {
+    '^connect-redis$': '<rootDir>/node_modules/connect-redis/dist/connect-redis.js',
+  },
+  transformIgnorePatterns: ['/node_modules/(?!connect-redis/)'],
   reporters: [
     'default',
     [
