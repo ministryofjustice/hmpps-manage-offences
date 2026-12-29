@@ -3357,23 +3357,7 @@ export type RequestToCreate = {
    * A code representing the offender's ethnicity (from the ETHNICITY reference domain).
    */
   ethnicity?:
-    | 'A9'
-    | 'B1'
-    | 'B2'
-    | 'B9'
-    | 'M1'
-    | 'M2'
-    | 'M3'
-    | 'M9'
-    | 'NS'
-    | 'O1'
-    | 'O2'
-    | 'O9'
-    | 'W1'
-    | 'W2'
-    | 'W3'
-    | 'W8'
-    | 'W9'
+    'A9' | 'B1' | 'B2' | 'B9' | 'M1' | 'M2' | 'M3' | 'M9' | 'NS' | 'O1' | 'O2' | 'O9' | 'W1' | 'W2' | 'W3' | 'W8' | 'W9'
   /**
    * The offender's CRO (Criminal Records Office) number.
    */
